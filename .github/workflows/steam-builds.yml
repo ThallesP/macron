@@ -96,7 +96,7 @@ jobs:
           ${ROWS}
           ```
 
-          **Before merging, let the Steam hook workflow check the build on this branch.** This run started it for `${BRANCH}` ([its runs](${HOOK_RUNS})): it installs Steam from Valve's DMG (the `macos-signed-2` variant), applies the hook to that build, and checks that the switch library turns Steam Play on in the running client, that Steam still reaches its login window, and that `macron steam disable` leaves Steam.app as Valve shipped it. Merge only when that run is green; on `main` the Steam Play workflow then presses Steam's real buttons with the test account. Rows for the other variants rest on Valve's manifest alone (README.md, "Steam hook").
+          **Before merging, let the Steam hook workflow check the build on this branch.** This run started it for `${BRANCH}` ([its runs](${HOOK_RUNS})): it installs Steam from Valve's DMG (the `macos-signed-2` variant), applies the hook to that build, and checks that the switch library turns Steam Play on in the running client, that Steam still reaches its login window, and that `macron steam disable` leaves Steam.app as Valve shipped it. Merge only when that run is green; on `main` the Steam Play workflow then presses Steam's real buttons with the test account. Rows for the other variants rest on Valve's manifest alone (docs/steam-hook.md).
 
           A pull request opened with the workflow's token starts no `pull_request` workflows: close and reopen it to run Test. Every run of the Steam builds workflow resets this branch to `main` plus the missing rows until it merges. Nothing here merges by itself.
           EOF

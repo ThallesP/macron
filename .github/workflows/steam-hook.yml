@@ -60,7 +60,7 @@ jobs:
           if ! bin/macron steam enable > "$EVIDENCE/enable.txt" 2> "$EVIDENCE/enable.err"; then
             cat "$EVIDENCE/enable.err"
             build=$(bin/macron steam status --json | sed -E 's/.*"id":"([^"]*)".*/\1/')
-            echo "::error title=Steam build not in the table::The current Steam build is $build; macron steam enable refused it: $(cat "$EVIDENCE/enable.err"). README.md \"Steam hook\" says how to add it."
+            echo "::error title=Steam build not in the table::The current Steam build is $build; macron steam enable refused it: $(cat "$EVIDENCE/enable.err"). docs/steam-hook.md says how to add it."
             exit 1
           fi
           cat "$EVIDENCE/enable.txt"

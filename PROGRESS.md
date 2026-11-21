@@ -249,9 +249,9 @@ Phase 1 (loop day 1) for reference: gates 1 to 4 are green in CI on main ([Scena
 
 ## Layout
 
-- `cmd/macron`, `internal/{wineruntime,launch,failure}`, `fixes/`: the launcher. README.md documents it.
+- `cmd/macron`, `internal/{wineruntime,launch,failure}`, `fixes/`: the launcher. docs/launcher.md documents it.
 - `cmd/macron-check`, `internal/{check,imagecheck,scenario}`, `scenarios/`, `ci/build-bundle.sh`: the scenario checks. docs/checks.md defines the measure; it was committed before any Macron output was compared.
-- `cmd/steam-builds`, `internal/steamhook/{cdn,table}.go`: the Steam build table kept current from Valve's update manifest. README.md "Steam hook".
+- `cmd/steam-builds`, `internal/steamhook/{cdn,table}.go`: the Steam build table kept current from Valve's update manifest. docs/steam-hook.md.
 - `.github/workflows/`: `test.yml` (Go tests, Linux), `scenarios.yml` (scenarios on macos-26), `reference.yml` (references on windows-latest), `sandbox.yml` (sbx), `steam-hook.yml` (the hook against a real Steam on macos-26), `steam-builds.yml` (daily: Valve's current build against `KnownBuilds`).
 
 ## From the MacBook, 2026-11-14

@@ -305,7 +305,7 @@ func unknownBuildError(build Build) *failure.Error {
 		hashes = append(hashes, name+" sha256 "+build.SHA256[name])
 	}
 	return failure.Errorf(failure.CodeUnknownBuild,
-		"Steam build %s is not in macron's table of known builds (%s); nothing was changed. README.md \"Steam hook\" says how to add a build",
+		"Steam build %s is not in macron's table of known builds (%s); nothing was changed. docs/steam-hook.md says how to add a build",
 		build.ID, strings.Join(hashes, ", "))
 }
 
