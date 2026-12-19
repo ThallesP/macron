@@ -27,4 +27,30 @@ var KnownBuilds = []KnownBuild{
 			Stop:    Instruction{Address: 0x119c84c, Original: 0x3707fd00, Patched: 0x17ffffe8},
 		},
 	},
+	{
+		ID:      "1797451042",
+		Variant: "macos-signed-2",
+		Files: []KnownFile{
+			{Path: "steamclient.dylib", SHA256: "43584296436dd0de8ed67029b91b1af738dc1f33b8ff17ca6a79331b15b81305", Package: "bins_client_osx.zip.19c6872b510a2feac245d2d93369b061aa37c8a6"},
+			{Path: "steam_osx", SHA256: "3a4b046970d6d3c8a4568e1e4ea341e3c0f8cd586a7ee0b15e48cf753edfdbd5", Package: "steam_osx_macos-signed-2.zip.1cf630709105b8a28dd896ec8d048e8bf7dcd911"},
+		},
+		Client: ClientCode{
+			UUID:    "4313d74a9684361297c22c05a01d8edf",
+			Enabled: Instruction{Address: 0x6cbbc4, Original: 0x1a9f17e8, Patched: 0x52800028},
+			Stop:    Instruction{Address: 0x12be10c, Original: 0x3707fd00, Patched: 0x17ffffe8},
+		},
+	},
+	{
+		ID:      "1797451042",
+		Variant: "plain",
+		Files: []KnownFile{
+			{Path: "steamclient.dylib", SHA256: "43584296436dd0de8ed67029b91b1af738dc1f33b8ff17ca6a79331b15b81305", Package: "bins_client_osx.zip.19c6872b510a2feac245d2d93369b061aa37c8a6"},
+			{Path: "steam_osx", SHA256: "4ca16ef90689ee58dd79833c3e823bbf66c7aba4a9c4c6e5c68bd60e17b996f6", Package: "steam_osx.zip.653bf3165aad02925932f1285dca42e8a934cc5f"},
+		},
+		Client: ClientCode{
+			UUID:    "4313d74a9684361297c22c05a01d8edf",
+			Enabled: Instruction{Address: 0x6cbbc4, Original: 0x1a9f17e8, Patched: 0x52800028},
+			Stop:    Instruction{Address: 0x12be10c, Original: 0x3707fd00, Patched: 0x17ffffe8},
+		},
+	},
 }
