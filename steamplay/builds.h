@@ -16,4 +16,5 @@ struct steam_build {
 
 static const struct steam_build steam_builds[] = {
     {"1794536281", "221faa3a6a2c36c99130b0a45028af1b", { 0x6bab8c, 0x1a9f17e8, 0x52800028 }, { 0x119c84c, 0x3707fd00, 0x17ffffe8 }},
+    {"1797911173", "8aa3d93ef2cd36d8ab5beb5cf81ee31a", { 0x6cc020, 0x1a9f17e8, 0x52800028 }, { 0x12be58c, 0x3707fd00, 0x17ffffe8 }},
 };
